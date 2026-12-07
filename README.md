@@ -1,6 +1,6 @@
 # Guardian Protection Website
 
-Recruiting website for Guardian Protection (Sales). Live at https://guardianprotectioncareers.com (GitHub Pages). Created with Recruit Hopper on November 30, 2026.
+Recruiting website for Guardian Protection (Sales). Live at https://guardianprotectioncareers.com (GitHub Pages). Created with Recruit Hopper on December 7, 2026.
 
 ## Editing without a computer setup
 
@@ -38,6 +38,6 @@ Campaign fields you can paste into Telnyx:
 - **Opt-in workflow**: Users opt in via the contact form at https://guardianprotectioncareers.com/#contact by checking an optional, unchecked SMS consent checkbox and providing their mobile number. Disclosures include brand name, message frequency, msg &amp; data rates, HELP/STOP, and links to the Privacy Policy (https://guardianprotectioncareers.com/privacy.html) and Terms (https://guardianprotectioncareers.com/terms.html).
 - **Sample message 1**: Guardian Protection: Hi {name}, your interview with {company} is confirmed for {date} at {time}. Reply STOP to opt out.
 - **Sample message 2**: Guardian Protection: New sales role in {city}: {title}. Interested? Reply YES and we will reach out. Reply STOP to opt out, HELP for help.
-- **HELP reply**: Guardian Protection: For help, email mwilson.trfs@gmail.com or call (770) 301-0711. Msg &amp; data rates may apply. Reply STOP to opt out.
+- **HELP reply**: Guardian Protection: For help, email matt@guardianprotectioncareers.com or call (770) 301-0711. Msg &amp; data rates may apply. Reply STOP to opt out.
 - **STOP reply**: Guardian Protection: You have been unsubscribed and will receive no further messages. Reply START to resubscribe.
 - **Opt-in confirmation**: Guardian Protection: Thanks for subscribing to recruiting updates. Msg frequency may vary. Msg &amp; data rates may apply. Consent is not a condition of purchase. Reply HELP for help, STOP to opt out.
