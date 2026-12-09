@@ -70,8 +70,8 @@ if (form) {
       `Name: ${f.get("name")}\nEmail: ${f.get("email")}\nMobile: ${f.get("phone") || "-"}\n` +
       `Company / Role: ${f.get("company") || "-"}\nI am: ${f.get("type")}\n\n${f.get("message")}\n\n` +
       `--- SMS consent ---\n` +
-      `Recruiting/account texts: ${yn(f.get("sms_consent_service"))}\n` +
-      `Job alerts/promotional texts: ${yn(f.get("sms_consent_marketing"))}\n` +
+      `Career/account texts: ${yn(f.get("sms_consent_service"))}\n` +
+      `Career alerts/promotional texts: ${yn(f.get("sms_consent_marketing"))}\n` +
       `Submitted: ${new Date().toISOString()} from ${location.href}`;
     window.location.href =
       `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
